@@ -1,0 +1,11 @@
+---
+title: "hobbies"
+---
+
+## My Hobbies
+
+-   **Hiking:** I love being outdoors and getting fresh air.
+-   **Baking:** Making desserts is very relaxing for me.
+-   **Video Games:** I like playing games with my friends online.
+
+![Me playing video games](videogames.png)

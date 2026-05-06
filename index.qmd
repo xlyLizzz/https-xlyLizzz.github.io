@@ -1,0 +1,27 @@
+---
+title: "Luyi Xie"
+about: 
+  template: jolla
+  image: myrabbit.jpg
+  links:
+    - icon: envelope
+      text: Email
+      href: liz@outlook.com
+    - icon: github
+      text: GitHub
+      href: https://github.com
+---
+
+::: {#ppc}
+## Skills
+
+-   Swimming
+-   Running
+-   Dreaming
+
+## Education
+
+-   College: University of Colorado Denver
+-   Major: Math
+-   Minor: Data Science
+:::
